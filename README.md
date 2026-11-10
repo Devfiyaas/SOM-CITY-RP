@@ -1,51 +1,42 @@
-# Astro on Netlify Platform Starter
+# SOM STAR RP — FIYAAS Web Project
 
-[Live Demo](https://astro-platform-starter.netlify.app/)
 
-A modern starter based on Astro.js, Tailwind, and [Netlify Core Primitives](https://docs.netlify.com/core/overview/#develop) (Edge Functions, Image CDN, Blob Store).
 
-## Astro Commands
+**SOM STAR RP** is a web project in the **FIYAAS** portfolio. This repository is built with **Astro** and **Netlify** and currently contains platform starter/demo pages. It is not yet a finished roleplay website, server, or game.
 
-All commands are run from the root of the project, from a terminal:
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
 
-## Deploying to Netlify
+## Current Project Status
 
-[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/netlify-templates/astro-platform-starter)
+The project demonstrates Astro pages and Netlify platform features such as edge functions, image delivery, blob storage, and revalidation. The roleplay-specific content and functionality are still in development.
 
-## Developing Locally
 
-| Prerequisites                                                                |
-| :--------------------------------------------------------------------------- |
-| [Node.js](https://nodejs.org/) v18.14+.                                      |
-| (optional) [nvm](https://github.com/nvm-sh/nvm) for Node version management. |
 
-1. Clone this repository, then run `npm install` in its root directory.
+This project is based on the [Netlify Astro Platform Starter](https://github.com/netlify-templates/astro-platform-starter). Please retain the original template attribution when adapting or redistributing its code.
 
-2. For the starter to have full functionality locally (e.g. edge functions, blob store), please ensure you have an up-to-date version of Netlify CLI. Run:
 
-```
-npm install netlify-cli@latest -g
-```
 
-3. Link your local repository to the deployed Netlify site. This will ensure you're using the same runtime version for both local development and your deployed site.
+## Run Locally
 
-```
-netlify link
-```
+Use Node.js v18.14 or newer and npm. From the project folder, run `npm install` followed by `npm run dev`. The Astro development server normally runs at `http://localhost:4321`. To build and preview the production version, run `npm run build` followed by `npm run preview`.
 
-4. Then, run the Astro.js development server via Netlify CLI:
 
-```
-netlify dev
-```
 
-If your browser doesn't navigate to the site automatically, visit [localhost:8888](http://localhost:8888).
+Some Netlify examples require the Netlify CLI and a linked Netlify site. Install it with `npm install netlify-cli@latest -g`, link your site with `netlify link`, then run `netlify dev` (usually at `http://localhost:8888`).
+
+
+
+## FIYAAS — Official Links
+
+Website: [fiyaas.kesug.com](https://fiyaas.kesug.com) | GitHub: [s2rxibra-hub](https://github.com/s2rxibra-hub) | TikTok: [@fiyaas_](https://www.tiktok.com/@fiyaas_)
+
+
+
+## More FIYAAS Projects
+
+[Somcity — web project](https://github.com/s2rxibra-hub/Somcity) | [Aarka Hanad — Android](https://github.com/s2rxibra-hub/Aargosu)
+
+
+
+**Project owner:** FIYAAS | **Stack:** Astro, React, Tailwind CSS, Netlify
+
