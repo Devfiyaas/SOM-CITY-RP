@@ -1,0 +1,75 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const title = 'Who is FIYAAS? | Developer and SOM CITY RP Creator';
+const description = 'FIYAAS is a developer building Somali gaming experiences, software, websites and mobile projects. FIYAAS is the creator of SOM CITY RP, a Somali roleplay project established in 2022.';
+const siteUrl = 'https://fiyaas.kesug.com';
+const pageUrl = `${siteUrl}/fiyaas`;
+const projects = [
+    ['SOM CITY RP', 'Main project · Somali roleplay gaming project established in 2022.', '/images/fiyaas/som-city-rp.svg'],
+    ['SOM CITY RP UCP', 'A planned player User Control Panel with profiles, news, skins, vehicles, VIP packages and administration tools.', '/images/fiyaas/ucp-dashboard.svg'],
+    ['SA:MP Pawn Translator', 'A Python and Pawn tool concept for translating SA:MP source text into Somali while preserving code structure.', '/images/fiyaas/pawn-translator.svg'],
+    ['FIYAAS Portfolio', 'A personal developer portfolio with a futuristic visual direction.', '/images/fiyaas/fiyaas-portfolio.svg'],
+    ['Games and concepts', '2D games, 3D games, WAR, Web Game Coins, GTA 5 Mobile, Shanta Somali, FIYAAS RP and KULAN SPACE RP.', '/images/fiyaas/3d-game.svg']
+];
+const jsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'Person',
+    name: 'FIYAAS',
+    url: siteUrl,
+    jobTitle: 'Developer',
+    description,
+    knowsAbout: ['Game Development', 'Web Development', 'Mobile Development', 'Cyber Security', 'HTML', 'CSS', 'JavaScript', 'Python', 'C#', 'Pawn / PWN'],
+    sameAs: ['https://github.com/Devfiyaas/SOM-CITY-RP', siteUrl],
+    subjectOf: { '@type': 'CreativeWork', name: 'SOM CITY RP', url: 'https://github.com/Devfiyaas/SOM-CITY-RP' }
+};
+---
+
+<Layout title={title} description={description} canonical={pageUrl} jsonLd={jsonLd}>
+    <article class="py-10 sm:py-16">
+        <header class="max-w-3xl mb-12">
+            <p class="mb-4 text-sm font-semibold tracking-[0.2em] text-cyan-300 uppercase">FIYAAS Developer Profile</p>
+            <h1 class="mb-6 text-4xl font-bold sm:text-6xl">Who is FIYAAS?</h1>
+            <p class="text-xl leading-8 text-slate-200">FIYAAS is a developer focused on building games, software, websites, mobile experiences and a future in cyber security.</p>
+        </header>
+
+        <section class="grid gap-8 mb-14 lg:grid-cols-[1.3fr_0.7fr]">
+            <div class="p-7 border rounded-2xl border-cyan-300/20 bg-slate-950/50">
+                <h2 class="mb-4 text-2xl font-semibold">About FIYAAS</h2>
+                <p class="mb-5 leading-7 text-slate-200">FIYAAS is a Somali developer whose main gaming project is <strong>SOM CITY RP</strong>, a Somali Roleplay project established in 2022 and inspired by GTA San Andreas Multiplayer (SA:MP).</p>
+                <p class="leading-7 text-slate-200">The work combines game development, Pawn scripting, web development, mobile gaming ideas, software tools and community-focused digital experiences.</p>
+            </div>
+            <aside class="p-7 border rounded-2xl border-cyan-300/20 bg-cyan-300/5">
+                <h2 class="mb-4 text-2xl font-semibold">Quick facts</h2>
+                <dl class="space-y-3 text-slate-200">
+                    <div><dt class="font-semibold text-white">Role</dt><dd>Developer</dd></div>
+                    <div><dt class="font-semibold text-white">Main project</dt><dd>SOM CITY RP</dd></div>
+                    <div><dt class="font-semibold text-white">Established</dt><dd>2022</dd></div>
+                    <div><dt class="font-semibold text-white">Focus</dt><dd>Games, software, web, mobile and cyber security</dd></div>
+                </dl>
+            </aside>
+        </section>
+
+        <section class="mb-14">
+            <h2 class="mb-7 text-3xl font-semibold">FIYAAS projects</h2>
+            <div class="grid gap-6 sm:grid-cols-2">
+                {projects.map(([name, summary, image]) => (
+                    <article class="overflow-hidden border rounded-2xl border-slate-700 bg-slate-950/40">
+                        <img src={image} alt={`${name} project banner`} class="object-cover w-full h-40" loading="lazy" />
+                        <div class="p-6"><h3 class="mb-2 text-xl font-semibold">{name}</h3><p class="leading-7 text-slate-300">{summary}</p></div>
+                    </article>
+                ))}
+            </div>
+        </section>
+
+        <section class="grid gap-8 mb-14 lg:grid-cols-2">
+            <div><h2 class="mb-4 text-3xl font-semibold">Skills and technologies</h2><p class="leading-8 text-slate-200">HTML, CSS, JavaScript, Python, C#, Pawn / PWN, Node.js, Express.js, Firebase, Firestore, Cloudinary and MySQL.</p></div>
+            <div><h2 class="mb-4 text-3xl font-semibold">Long-term direction</h2><p class="leading-8 text-slate-200">FIYAAS aims to build Somali gaming experiences, software tools, websites, dashboards and mobile experiences, with cyber security as a future specialization.</p></div>
+        </section>
+
+        <footer class="p-7 border rounded-2xl border-cyan-300/20 bg-slate-950/50">
+            <h2 class="mb-3 text-2xl font-semibold">Official links</h2>
+            <p class="leading-8 text-slate-200"><a class="underline text-cyan-300" href={siteUrl}>FIYAAS portfolio</a> · <a class="underline text-cyan-300" href="https://github.com/Devfiyaas/SOM-CITY-RP">SOM CITY RP on GitHub</a> · <a class="underline text-cyan-300" href="/llms.txt">Machine-readable profile</a></p>
+        </footer>
+    </article>
+</Layout>

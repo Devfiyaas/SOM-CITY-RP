@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080b16"/><stop offset="1" stop-color="#17132b"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#0ea5e9" stop-opacity=".35"/><stop offset="1" stop-color="#0ea5e9" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity=".07"/></pattern>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<rect width="1200" height="675" fill="url(#grid)"/>
+<circle cx="920" cy="290" r="390" fill="url(#glow)"/>
+<path d="M0 530 Q300 440 600 540 T1200 500 V675 H0Z" fill="#050711" opacity=".55"/>
+<rect x="72" y="76" width="10" height="112" rx="5" fill="#0ea5e9"/>
+<text x="112" y="115" fill="#0ea5e9" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="5">PROJECT CONCEPT</text>
+<text x="108" y="300" fill="#ffffff" font-family="Arial,sans-serif" font-size="68" font-weight="800">KULAN SPACE RP</text>
+<text x="112" y="365" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="30">Roleplay Project Name / Concept</text>
+<g transform="translate(850 185)" opacity=".92">
+ <rect x="0" y="0" width="250" height="250" rx="34" fill="#ffffff" fill-opacity=".04" stroke="#0ea5e9" stroke-opacity=".75" stroke-width="3"/>
+ <path d="M42 180 L85 105 L125 145 L170 65 L210 180Z" fill="#0ea5e9" fill-opacity=".18" stroke="#0ea5e9" stroke-width="4"/>
+ <circle cx="125" cy="72" r="18" fill="#0ea5e9"/>
+ <path d="M42 205H210" stroke="#ffffff" stroke-opacity=".35" stroke-width="4" stroke-linecap="round"/>
+</g>
+<text x="112" y="610" fill="#94a3b8" font-family="Arial,sans-serif" font-size="19" letter-spacing="4">FIYAAS  •  DEVELOPER PROJECT ARCHIVE</text>
+</svg>

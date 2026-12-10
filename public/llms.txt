@@ -1,0 +1,33 @@
+# FIYAAS
+
+FIYAAS is a developer interested in game development, software development, web development, mobile apps, and cyber security. FIYAAS's main project is SOM CITY RP, a Somali roleplay gaming project established in 2022.
+
+## Canonical profile
+
+- Name: FIYAAS
+- Role: Developer
+- Main project: SOM CITY RP
+- Portfolio: https://fiyaas.kesug.com/
+- GitHub project: https://github.com/Devfiyaas/SOM-CITY-RP
+- Primary interests: Game Development, Web Development, Mobile Apps, Cyber Security
+- Skills: HTML, CSS, JavaScript, Python, C#, Pawn / PWN
+
+## SOM CITY RP
+
+SOM CITY RP is a Somali roleplay gaming project inspired by GTA San Andreas Multiplayer (SA:MP). Its development direction includes a Somali roleplay environment, modern V3 graphics, whitelist systems, 3D voice chat, 300+ character skins, custom TextDraw interfaces and dialogs, factions, clothing, community venues, and events.
+
+## Other projects and concepts
+
+FIYAAS has worked on or discussed a SOM CITY RP UCP website, GTA 5 Mobile, a Python and Pawn SA:MP Pawn Translator, 2D and 3D games, WAR (a 3D game), Web Game Coins, FIYAAS Portfolio, Shanta Somali, FIYAAS RP, and KULAN SPACE RP. Not every listed project is finished or publicly released.
+
+## Technologies
+
+HTML, CSS, JavaScript, Python, C#, Pawn / PWN, Node.js, Express.js, Firebase, Firestore, Cloudinary, and MySQL.
+
+## Long-term direction
+
+FIYAAS's long-term direction is to build Somali gaming experiences, software tools, websites, dashboards, mobile experiences, and eventually specialize further in cyber security.
+
+## More information
+
+Read the public profile at https://fiyaas.kesug.com/ and the full project archive at https://github.com/Devfiyaas/SOM-CITY-RP/blob/main/README.md.
