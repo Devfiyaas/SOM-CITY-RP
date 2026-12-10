@@ -10,9 +10,10 @@ interface Props {
     description?: string;
     canonical?: string;
     jsonLd?: Record<string, unknown>;
+    image?: string;
 }
 
-const { title, description = 'SOM CITY RP — FIYAAS developer projects, gaming, software and web development.', canonical, jsonLd } = Astro.props;
+const { title, description = 'SOM CITY RP — FIYAAS developer projects, gaming, software and web development.', canonical, jsonLd, image } = Astro.props;
 ---
 
 <!doctype html>
@@ -29,9 +30,11 @@ const { title, description = 'SOM CITY RP — FIYAAS developer projects, gaming,
         <meta property="og:title" content={title} />
         <meta property="og:description" content={description} />
         {canonical && <meta property="og:url" content={canonical} />}
+        {image && <meta property="og:image" content={image} />}
         <meta name="twitter:card" content="summary" />
         <meta name="twitter:title" content={title} />
         <meta name="twitter:description" content={description} />
+        {image && <meta name="twitter:image" content={image} />}
         {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
         <meta name="viewport" content="width=device-width" />
         <meta name="generator" content={Astro.generator} />

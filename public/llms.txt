@@ -30,4 +30,4 @@ FIYAAS's long-term direction is to build Somali gaming experiences, software too
 
 ## More information
 
-Read the public profile at https://fiyaas.kesug.com/ and the full project archive at https://github.com/Devfiyaas/SOM-CITY-RP/blob/main/README.md.
+Read the official public profile and photo at https://fiyaas.kesug.com/ (photo: https://fiyaas.kesug.com/images/fiyaas/fiyaasphoto.png) and the full project archive at https://github.com/Devfiyaas/SOM-CITY-RP/blob/main/README.md.

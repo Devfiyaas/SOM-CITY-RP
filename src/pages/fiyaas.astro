@@ -4,7 +4,7 @@ import Layout from '../layouts/Layout.astro';
 const title = 'Who is FIYAAS? | Developer and SOM CITY RP Creator';
 const description = 'FIYAAS is a developer building Somali gaming experiences, software, websites and mobile projects. FIYAAS is the creator of SOM CITY RP, a Somali roleplay project established in 2022.';
 const siteUrl = 'https://fiyaas.kesug.com';
-const pageUrl = `${siteUrl}/fiyaas`;
+const pageUrl = siteUrl;
 const projects = [
     ['SOM CITY RP', 'Main project · Somali roleplay gaming project established in 2022.', '/images/fiyaas/som-city-rp.svg'],
     ['SOM CITY RP UCP', 'A planned player User Control Panel with profiles, news, skins, vehicles, VIP packages and administration tools.', '/images/fiyaas/ucp-dashboard.svg'],
@@ -17,6 +17,7 @@ const jsonLd = {
     '@type': 'Person',
     name: 'FIYAAS',
     url: siteUrl,
+    image: `${siteUrl}/images/fiyaas/fiyaasphoto.png`,
     jobTitle: 'Developer',
     description,
     knowsAbout: ['Game Development', 'Web Development', 'Mobile Development', 'Cyber Security', 'HTML', 'CSS', 'JavaScript', 'Python', 'C#', 'Pawn / PWN'],
@@ -25,12 +26,13 @@ const jsonLd = {
 };
 ---
 
-<Layout title={title} description={description} canonical={pageUrl} jsonLd={jsonLd}>
+<Layout title={title} description={description} canonical={pageUrl} image={`${siteUrl}/images/fiyaas/fiyaasphoto.png`} jsonLd={jsonLd}>
     <article class="py-10 sm:py-16">
-        <header class="max-w-3xl mb-12">
+        <header class="grid gap-8 items-center max-w-4xl mb-12 sm:grid-cols-[1fr_220px]">
             <p class="mb-4 text-sm font-semibold tracking-[0.2em] text-cyan-300 uppercase">FIYAAS Developer Profile</p>
             <h1 class="mb-6 text-4xl font-bold sm:text-6xl">Who is FIYAAS?</h1>
             <p class="text-xl leading-8 text-slate-200">FIYAAS is a developer focused on building games, software, websites, mobile experiences and a future in cyber security.</p>
+            <img src="/images/fiyaas/fiyaasphoto.png" alt="FIYAAS developer" class="object-cover w-52 h-52 rounded-2xl border border-cyan-300/30" />
         </header>
 
         <section class="grid gap-8 mb-14 lg:grid-cols-[1.3fr_0.7fr]">
