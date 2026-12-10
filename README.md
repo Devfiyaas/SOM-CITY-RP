@@ -1,8 +1,8 @@
-# SOM city RP — FIYAAS Web Project
+# SOM CITY RP — FIYAAS Web Project
 
 
 
-**SOM city RP** is a web project in the **FIYAAS** portfolio. This repository is built with **Astro** and **Netlify** and currently contains platform starter/demo pages. It is not yet a finished roleplay website, server, or game.
+**SOM CITY RP** is a web project in the **FIYAAS** portfolio. This repository is built with **Astro** and **Netlify** and currently contains platform starter/demo pages. It is not yet a finished roleplay website, server, or game.
 
 
 
